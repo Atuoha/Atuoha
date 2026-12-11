@@ -7,7 +7,7 @@
 ### [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Arial&size=26&duration=4976&pause=1000&color=FFFFFF&width=435&lines=%F0%9F%91%8B+Hi+there%2C+I'm+Atuoha+Anthony)](https://git.io/typing-svg)
 
 
-Atuoha Anthony is a Mobile Software Engineer with a primary focus on Flutter and Dart, as well as Kotlin and Swift, and experience with AI-powered applications.
+Atuoha Anthony is a Mobile Software Engineer with a primary focus on Flutter and Dart, as well as React Native, Kotlin and Swift, and experience with AI-powered applications.
 
 [<img src="https://img.shields.io/badge/X-%231DA1F2.svg?&style=for-the-badge&logo=x&logoColor=white">](https://twitter.com/atuohaa)
 [<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/atuoha-anthony/)
